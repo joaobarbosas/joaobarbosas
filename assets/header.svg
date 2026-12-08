@@ -2,8 +2,9 @@
   <rect width="1280" height="360" rx="16" fill="#12110f"/>
   <rect x="0.5" y="0.5" width="1279" height="359" rx="16" fill="none" stroke="#2f2c27"/>
   <g font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="1.5">
-    <text x="64" y="72" fill="#ece7dc">SOFTWARE ENGINEER</text>
-    <text x="232" y="72" fill="#958e82">· FLORIANÓPOLIS, BRAZIL · UTC−3</text>
+    <rect x="64" y="61" width="11" height="11" fill="#ff6a45"/>
+    <text x="86" y="72" fill="#ece7dc">SOFTWARE ENGINEER</text>
+    <text x="254" y="72" fill="#958e82">· FLORIANÓPOLIS, BRAZIL · UTC−3</text>
   </g>
   <text x="62" y="160" fill="#ece7dc" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="74" letter-spacing="-1.5">João Pedro Sanches</text>
   <text x="64" y="222" fill="#ff6a45" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="46" font-style="italic" letter-spacing="-0.5">Full Stack Software Engineer</text>
@@ -11,6 +12,4 @@
   <g font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#958e82" letter-spacing="1">
     <text x="64" y="324">JAVA · SPRING BOOT · C# · .NET · REACT · NEXT.JS · TYPESCRIPT · SQL</text>
   </g>
-  <line x1="1216" y1="64" x2="1216" y2="296" stroke="#2f2c27"/>
-  <circle cx="1216" cy="120" r="5" fill="#ff6a45"/>
 </svg>

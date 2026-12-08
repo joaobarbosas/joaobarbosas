@@ -12,11 +12,9 @@
 
 I work across the whole feature: back-end services and REST APIs in Java/Spring Boot and C#/.NET, the React and Next.js screens on top of them, and the integrations that hold them together. I started in QA, so tests and reliable releases are part of how I build.
 
-|   |   |
-| --- | --- |
-| **Now** | Full Stack Developer at **Astro 7**, building supplier onboarding for **Bionexo**'s B2B healthcare marketplace: invite-based registration, supplier management screens and onboarding with an external identity provider. |
-| **Before** | **Facility Consignado**: credit operations and automation in C#. **X.Digital Brasil**: payments and Pix integrations. |
-| **Built & runs** | **[Your Home](https://yourhomedigital.com.br)**: a rental platform in production that has already closed real deals. |
+- **Now:** Full Stack Developer at **Astro 7**, building supplier onboarding for **Bionexo**'s B2B healthcare marketplace: invite-based registration, supplier management screens and onboarding with an external identity provider.
+- **Before:** **Facility Consignado**, credit operations and automation in C#. **X.Digital Brasil**, payments and Pix integrations.
+- **Built & runs:** **[Your Home](https://yourhomedigital.com.br)**, a rental platform in production that has already closed real deals.
 
 ## Tech stack
 
