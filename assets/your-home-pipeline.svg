@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="250" viewBox="0 0 1280 250" role="img" aria-label="How Your Home runs in production: Browser, React 19 front end on Vercel, ASP.NET Core API in Docker on Render, PostgreSQL on Neon, Cloudinary and Brevo, UptimeRobot monitoring">
+  <rect width="1280" height="250" rx="16" fill="#12110f"/>
+  <rect x="0.5" y="0.5" width="1279" height="249" rx="16" fill="none" stroke="#2f2c27"/>
+  <text x="48" y="52" fill="#958e82" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5">YOUR HOME · HOW IT RUNS IN PRODUCTION</text>
+  <line x1="56" y1="100" x2="1056" y2="100" stroke="#ff6a45" stroke-width="2"/>
+  <line x1="1056" y1="100" x2="1232" y2="100" stroke="#4a463e" stroke-width="2"/>
+  <g fill="#12110f" stroke="#ece7dc" stroke-width="2">
+    <rect x="49" y="93" width="14" height="14" stroke="#ff6a45" stroke-dasharray="3 2"/>
+    <circle cx="256" cy="100" r="7"/>
+    <circle cx="456" cy="100" r="7"/>
+    <circle cx="656" cy="100" r="7"/>
+    <circle cx="856" cy="100" r="7"/>
+    <circle cx="1056" cy="100" r="7" fill="#ece7dc"/>
+  </g>
+  <g font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1">
+    <text x="48" y="140" fill="#958e82">01 <tspan fill="#ece7dc">CLIENT</tspan></text>
+    <text x="248" y="140" fill="#958e82">02 <tspan fill="#ece7dc">FRONT END</tspan></text>
+    <text x="448" y="140" fill="#958e82">03 <tspan fill="#ece7dc">API</tspan></text>
+    <text x="648" y="140" fill="#958e82">04 <tspan fill="#ece7dc">DATA</tspan></text>
+    <text x="848" y="140" fill="#958e82">05 <tspan fill="#ece7dc">MEDIA &amp; EMAIL</tspan></text>
+    <text x="1048" y="140" fill="#958e82">06 <tspan fill="#ece7dc">MONITORING</tspan></text>
+  </g>
+  <g font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#ece7dc">
+    <text x="48" y="168">Browser</text>
+    <text x="248" y="168">React 19 · Vite</text>
+    <text x="448" y="168">ASP.NET Core</text>
+    <text x="648" y="168">PostgreSQL</text>
+    <text x="848" y="168">Cloudinary · Brevo</text>
+    <text x="1048" y="168">UptimeRobot</text>
+  </g>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#bdb6a9">
+    <text x="48" y="194">Listing site</text><text x="48" y="214">and internal CRM</text>
+    <text x="248" y="194">Tailwind, on Vercel</text><text x="248" y="214">with a custom domain</text>
+    <text x="448" y="194">Docker on Render, CORS</text><text x="448" y="214">locked to exact origins</text>
+    <text x="648" y="194">Neon, São Paulo</text><text x="648" y="214">region</text>
+    <text x="848" y="194">Watermarked uploads,</text><text x="848" y="214">transactional email</text>
+    <text x="1048" y="194">Health-check</text><text x="1048" y="214">endpoint</text>
+  </g>
+</svg>
