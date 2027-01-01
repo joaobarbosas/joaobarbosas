@@ -23,11 +23,12 @@ The assistant can't change your data by itself. It can only propose:
 ```mermaid
 flowchart LR
     P[Assistant proposes<br/>a change] --> R{You review it}
-    R -- reject --> X[Nothing changes]
-    R -- edit --> P2[New version<br/>to review] --> R
     R -- confirm --> C{Has the data<br/>changed since?}
-    C -- yes --> P2
     C -- no --> E[Runs once,<br/>in one transaction]
+    C -- yes --> P2[New version<br/>to review]
+    R -- edit --> P2
+    P2 --> R
+    R -- reject --> X[Nothing changes]
 ```
 
 It also picks between AI models for each request, and moves to another one when a model fails or runs out of quota. The back end has more than 1,800 automated tests running on GitHub Actions.
