@@ -16,7 +16,7 @@ I got into development through QA. At X.Digital I tested the product and support
 
 ## Your Home
 
-[yourhomedigital.com.br](https://yourhomedigital.com.br) is a rental site for Florianópolis. I write the software and my partner handles sales. We have closed rentals through it, and we run the business on the CRM I built behind it. The code is private, but this is how it fits together:
+[yourhomedigital.com.br](https://yourhomedigital.com.br) is a rental site for Florianópolis. I built all of the software: the website, the CRM behind it and the cloud setup. It's in production, and rentals have already been closed through it. The code is private, but this is how it fits together:
 
 ```mermaid
 flowchart LR
